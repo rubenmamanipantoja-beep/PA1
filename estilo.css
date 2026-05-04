@@ -1,0 +1,65 @@
+.contenido{
+    max-width: 1900px;
+    margin: auto;
+    background-image: url(imagenes/fondo.jpg);
+    border: 1px solid black
+}
+.cabeza img{
+    width: 250px;
+    border-radius: 150px;
+    margin: 20px;
+    justify-content: left;
+}
+
+h2{
+    font-size: 50px;
+    margin-left: 15px;
+}
+p{
+    font-size: 35px;
+    margin-left: 15px;
+}
+.datos{
+    border: 8px solid black;
+    margin: 25px;
+    display: flex;
+}
+.cuadro{
+    background-color: white;
+    border: 1px solid black;
+    margin: 15px;
+    text-align: center;
+}
+.titulo1{
+    background-color: rgb(255, 115, 0);
+    font-size: 50px;
+    text-align: center;
+}
+.titulo2{
+    background-color: rgb(0, 119, 255);
+    font-size: 50px;
+    text-align: center;
+}
+.titulo3{
+    background-color: rgb(100, 245, 16);
+    font-size: 50px;
+    text-align: center;
+}
+.ejemplo img{
+    width: 800px;
+    box-shadow: 15px 15px 30px;
+
+}
+img {
+  display: block;
+  margin: 0 auto;
+}
+#pie{
+    border: 1px solid black;
+    border-radius: 15px;
+    margin: 45px;
+    background-color: white;
+}
+.linea{
+    width: 1800px;
+}
